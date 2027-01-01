@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:46:17.593944+00:00",
+  "generatedAt": "2027-01-01T20:58:22.985844+00:00",
   "issueWeek": "2026-12-28",
   "models": {
     "borelioza": {
@@ -37,7 +37,7 @@
           "score": 36
         }
       ],
-      "generatedAt": "2027-01-01T08:46:17.593944+00:00",
+      "generatedAt": "2027-01-01T20:58:22.985844+00:00",
       "inputWindow": "Sezona, občina, predhodno razpoložljivo prebivalstvo ter vreme — temperatura zraka in plitvih tal in padavine — v štirih zaključenih tednih t−4 do t−1.",
       "key": "borelioza",
       "limitations": [
@@ -6470,7 +6470,7 @@
           "score": 19
         }
       ],
-      "generatedAt": "2027-01-01T08:46:17.593944+00:00",
+      "generatedAt": "2027-01-01T20:58:22.985844+00:00",
       "inputWindow": "Letna sezona, statistična regija in predhodno razpoložljivo prebivalstvo; vreme in novejše prijave primerov niso vhod.",
       "key": "kme",
       "limitations": [
@@ -12877,7 +12877,7 @@
     "nativePolygonIntegration": false,
     "periodEnd": "2026-12-27",
     "periodStart": "2026-12-21",
-    "retrievalId": "retrieved_20270101T084617Z",
+    "retrievalId": "retrieved_20270101T205822Z",
     "retrievalWindowEnd": "2026-12-27",
     "retrievalWindowStart": "2026-11-23",
     "source": "Open-Meteo / DWD ICON, zaključeni tedni pred izdajo",
